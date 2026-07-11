@@ -1,0 +1,712 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+body{
+    font-family: 'Poppins', sans-serif;
+    background: #ffffff;
+    color: #333;
+    line-height: 1.6;
+}
+
+img{
+    width: 100%;
+    display: block;
+}
+
+a{
+    text-decoration: none;
+}
+
+ul{
+    list-style: none;
+}
+
+section{
+    padding: 80px 8%;
+}
+
+.container{
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.section-title{
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.section-title h2{
+    font-size: 38px;
+    color: darkred;
+    margin-bottom: 10px;
+}
+
+.section-title p{
+    color: gray;
+}
+
+.btn{
+    display: inline-block;
+    background: darkred;
+    color: white;
+    padding: 12px 28px;
+    border-radius: 5px;
+    transition: .3s;
+}
+
+.btn:hover{
+    background: goldenrod;
+}
+
+.btn-outline{
+    background: transparent;
+    border: 2px solid white;
+    margin-left: 10px;
+}
+
+.btn-outline:hover{
+    background: white;
+    color: darkred;
+}
+
+header{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 2%;
+    background: rgba(0,0,0,.5);
+}
+
+.logo{
+    display: flex;
+    align-items: center;
+}
+
+.logo img{
+    width: 55px;
+    margin-right: 10px;
+}
+
+.logo h2{
+    color: white;
+    font-size: 24px;
+}
+
+.nav-links{
+    display: flex;
+}
+
+.nav-links li{
+    margin-left: 25px;
+}
+
+.nav-links li a{
+    color: white;
+    transition: .3s;
+}
+
+.nav-links li a:hover,
+.nav-links li a.active{
+    color: gold;
+}
+
+.donate-btn{
+    margin-left: 30px;
+}
+
+.menu-btn{
+    display: none;
+    color: white;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+.hero{
+    height: 100vh;
+    background-image: linear-gradient(rgba(0,0,0,.6), rgba(0,0,0,.6)),
+    url(img/image2.png);
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.hero-content{
+    color: white;
+    max-width: 750px;
+}
+
+.hero-content h1{
+    font-size: 60px;
+    margin-bottom: 20px;
+}
+
+.hero-content h1 span{
+    color: gold;
+}
+
+.hero-content p{
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+
+.hero-buttons{
+    display: flex;
+    justify-content: center;
+}
+
+.hero-buttons .btn{
+    margin: 0 10px;
+}
+
+.about .container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 50px;
+}
+
+.about-image{
+    flex: 1;
+}
+
+.about-image img{
+    border-radius: 10px;
+}
+
+.about-text{
+    flex: 1;
+}
+
+.about-text h5{
+    color: darkred;
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.about-text h2{
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.about-text p{
+    margin-bottom: 25px;
+    color: #666;
+}
+
+.mission{
+    background: #f8f8f8;
+}
+
+.mission .container{
+    display: flex;
+    gap: 30px;
+}
+
+.card{
+    flex: 1;
+    background: white;
+    padding: 30px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,.1);
+}
+
+.card i{
+    font-size: 45px;
+    color: darkred;
+    margin-bottom: 20px;
+}
+
+.card h3{
+    margin-bottom: 15px;
+}
+
+.card p{
+    color: #666;
+}
+
+.services .container{
+    display: flex;
+    gap: 30px;
+}
+
+.service-card{
+    flex: 1;
+    background: darkred;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+    border-radius: 10px;
+}
+
+.service-card h3{
+    margin-bottom: 15px;
+}
+
+.service-card h4{
+    color: gold;
+    font-size: 22px;
+}
+
+.ministries{
+    background: #f8f8f8;
+}
+
+.ministries .container{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.ministry-box{
+    background: white;
+    padding: 40px 25px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,.1);
+    transition: .3s;
+}
+
+.ministry-box:hover{
+    transform: translateY(-10px);
+}
+
+.ministry-box i{
+    font-size: 45px;
+    color: darkred;
+    margin-bottom: 20px;
+}
+
+.ministry-box h3{
+    font-size: 22px;
+    color: #333;
+}
+
+.events .container{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.event-card{
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,.1);
+    transition: .3s;
+}
+
+.event-card:hover{
+    transform: translateY(-10px);
+}
+
+.event-card img{
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.event-card h3{
+    margin: 20px;
+    color: darkred;
+}
+
+.event-card p{
+    margin: 0 20px 20px;
+    color: gray;
+}
+
+.sermons{
+    background: #f8f8f8;
+}
+
+.sermons .container{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.sermon-card{
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,.1);
+    text-align: center;
+    transition: .3s;
+}
+
+.sermon-card:hover{
+    transform: translateY(-10px);
+}
+
+.sermon-card img{
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+.sermon-card h3{
+    margin: 20px 0;
+    color: #333;
+}
+
+.sermon-card .btn{
+    margin-bottom: 25px;
+}
+
+.card:hover,
+.service-card:hover{
+    transform: translateY(-10px);
+    transition: .3s;
+}
+
+.gallery{
+    background: #ffffff;
+}
+
+.gallery-grid{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.gallery-grid img{
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.4s;
+}
+
+.gallery-grid img:hover{
+    transform: scale(1.05);
+    opacity: 0.9;
+}
+
+.pastor{
+    background: #f8f8f8;
+}
+
+.pastor .container{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+.pastor img{
+    width: 350px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,.2);
+}
+
+.pastor .container div{
+    flex: 1;
+}
+
+.pastor h2{
+    color: darkred;
+    font-size: 38px;
+    margin-bottom: 20px;
+}
+
+.pastor p{
+    color: #666;
+    line-height: 1.8;
+    font-size: 17px;
+}
+
+.contact{
+    background: white;
+}
+
+.contact form{
+    width: 100%;
+    max-width: 700px;
+    margin: auto;
+}
+
+.contact input,
+.contact textarea{
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.contact input:focus,
+.contact textarea:focus{
+    border-color: darkred;
+}
+
+.contact textarea{
+    height: 180px;
+    resize: none;
+}
+
+.contact button{
+    border: none;
+    cursor: pointer;
+}
+
+.contact input:hover,
+.contact textarea:hover{
+    border-color: goldenrod;
+}
+
+.pastor img,
+.gallery-grid img{
+    transition: 0.4s;
+}
+
+.pastor img:hover{
+    transform: scale(1.03);
+}
+
+footer{
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 60px 8%;
+}
+
+footer h2{
+    color: gold;
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+footer p{
+    color: #ccc;
+    margin: 10px 0;
+}
+
+.socials{
+    margin: 30px 0;
+}
+
+.socials a{
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 45px;
+    height: 45px;
+    background: darkred;
+    color: white;
+    border-radius: 50%;
+    margin: 0 8px;
+    font-size: 18px;
+    transition: .3s;
+}
+
+.socials a:hover{
+    background: gold;
+    color: black;
+    transform: translateY(-5px);
+}
+
+header.sticky{
+    background: white;
+    box-shadow: 0 5px 15px rgba(0,0,0,.1);
+}
+
+header.sticky .logo h2{
+    color: darkred;
+}
+
+header.sticky .nav-links li a{
+    color: #333;
+}
+
+header.sticky .nav-links li a:hover,
+header.sticky .nav-links li a.active{
+    color: darkred;
+}
+
+header.sticky .menu-btn{
+    color: darkred;
+}
+
+@keyframes fadeUp{
+
+    from{
+        opacity: 0;
+        transform: translateY(40px);
+    }
+
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+.hero-content{
+    animation: fadeUp 1s ease;
+}
+
+@media(max-width:991px){
+
+    .navbar{
+        padding: 15px 5%;
+    }
+
+    .hero-content h1{
+        font-size: 45px;
+    }
+
+    .about .container,
+    .pastor .container{
+        flex-direction: column;
+    }
+
+    .mission .container,
+    .services .container{
+        flex-direction: column;
+    }
+
+    .ministries .container,
+    .events .container,
+    .sermons .container,
+    .gallery-grid{
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    .pastor img{
+        width: 100%;
+        max-width: 400px;
+    }
+
+}
+
+/*MOBILE MENU*/
+
+@media(max-width:768px){
+
+    .menu-btn{
+        display: block;
+    }
+
+    .donate-btn{
+        display: none;
+    }
+
+    .nav-links{
+        position: absolute;
+        top: 80px;
+        left: -100%;
+        width: 100%;
+        background: white;
+        flex-direction: column;
+        text-align: center;
+        transition: .4s;
+        padding: 20px 0;
+    }
+
+    .nav-links.active{
+        left: 0;
+    }
+
+    .nav-links li{
+        margin: 20px 0;
+    }
+
+    .nav-links li a{
+        color: #333;
+    }
+
+    .hero-content h1{
+        font-size: 36px;
+    }
+
+    .hero-content p{
+        font-size: 17px;
+    }
+
+    .hero-buttons{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .hero-buttons .btn{
+        margin: 10px 0;
+        width: 220px;
+        text-align: center;
+    }
+
+    .ministries .container,
+    .events .container,
+    .sermons .container,
+    .gallery-grid{
+        grid-template-columns: 1fr;
+    }
+
+    .section-title h2{
+        font-size: 30px;
+    }
+
+    .about-text h2,
+    .pastor h2{
+        font-size: 30px;
+    }
+
+}
+
+@media(max-width:480px){
+
+    section{
+        padding: 60px 5%;
+    }
+
+    .logo h2{
+        font-size: 20px;
+    }
+
+    .logo img{
+        width: 45px;
+    }
+
+    .hero-content h1{
+        font-size: 30px;
+    }
+
+    .hero-content p{
+        font-size: 16px;
+    }
+
+    .btn{
+        padding: 12px 22px;
+        font-size: 15px;
+    }
+
+    footer h2{
+        font-size: 28px;
+    }
+
+}
